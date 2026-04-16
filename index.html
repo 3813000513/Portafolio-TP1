@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Gabriel Lescano</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        /* Estilos para la foto de perfil */
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--secondary-color);
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            background-color: white; /* Por si tarda en cargar */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #bdc3c7;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: var(--secondary-color);
+            text-align: center;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 8px;
+            display: inline-block;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills-list li {
+            background: #ecf0f1;
+            padding: 8px 18px;
+            border-radius: 25px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .projects-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .projects-list { grid-template-columns: 1fr; }
+        }
+
+        .project-item {
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+            transition: transform 0.3s ease;
+        }
+
+        .project-item:hover { transform: translateY(-5px); }
+
+        .project-item h3 { color: var(--secondary-color); }
+
+        .contact-info p { margin: 10px 0; }
+        .contact-info i { color: var(--secondary-color); width: 25px; }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: var(--primary-color);
+            color: #bdc3c7;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://github.com/3813000513.png" alt="Foto de perfil de Gabriel Lescano" class="profile-pic">
+        <h1>Gabriel Lescano</h1>
+        <p><i class="fa-solid fa-code"></i> Estudiante de Tecnología | Desarrollador Web</p>
+    </header>
+
+    <nav>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="container">
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <p>Soy estudiante de la Universidad Tecnológica Nacional (UTN FRT). Me apasiona el aprendizaje continuo, especialmente en el área de bases de datos, desarrollo web y hardware.</p>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades Técnicas</h2>
+            <ul class="skills-list">
+                <li><i class="fa-brands fa-html5"></i> HTML5 & CSS3</li>
+                <li><i class="fa-solid fa-database"></i> SQL</li>
+                <li><i class="fa-solid fa-server"></i> Redis</li>
+                <li><i class="fa-solid fa-desktop"></i> Armado de PC</li>
+            </ul>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos Destacados</h2>
+            <div class="projects-list">
+                <div class="project-item">
+                    <h3>Sistema de Gestión de Ventas</h3>
+                    <p>Proyecto académico (Base de Datos I) enfocado en el modelado SQL para la administración de un negocio.</p>
+                </div>
+                <div class="project-item">
+                    <h3>Identidad Buba Pastas</h3>
+                    <p>Creación de identidad visual y diseño para emprendimiento gastronómico familiar.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="contact-info">
+                <p><i class="fa-solid fa-location-dot"></i> San Miguel de Tucumán, Argentina</p>
+                <p><i class="fa-brands fa-github"></i> github.com/3813000513</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Gabriel Lescano. Trabajo Práctico 1 - UTN FRT.</p>
+    </footer>
+
+    </body>
+</html>
